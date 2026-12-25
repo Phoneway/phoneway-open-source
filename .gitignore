@@ -1,5 +1,12 @@
+.cursor/
+RULES.md
+docs/
+Electronics Toolkit/
+File Unpacker/
+Digital Whiteboard/
+Download Manager/
+Shop Management/
 **/build/
-File Unpacker/third-party/
 .vs/
 *.user
 *.pth
