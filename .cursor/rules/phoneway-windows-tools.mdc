@@ -1,0 +1,16 @@
+---
+description: Rules for every Phoneway Windows tool, including future tools and new functions
+alwaysApply: true
+---
+
+# Phoneway Windows tools
+
+Every current and future Phoneway tool is a native Windows x64 app. New functions and new tools must follow these rules.
+
+- Target Windows 10 x64, Windows 11 x64, and later Windows. Use the Windows 10 compatibility manifest, PerMonitorV2 DPI, long paths, and `asInvoker`. Do not require administrator rights.
+- Use documented Windows APIs. If an API may be missing on an older supported Windows build, load it at runtime and keep a fallback. Do not reject a newer Windows version.
+- Keep the UI responsive. Heavy file, network, hash, PDF, and save work must not freeze the window. Search and typing must not rebuild the whole window on every key.
+- A visible button or field must run a real function. Do not leave print, save, labour, payment, cancel, or open actions as stubs.
+- Save user data atomically: write a temporary file, then replace the live file. Do not overwrite an existing backup or drive copy without loading or confirming it.
+- UI text stays English. Keep the shared dark theme, Light toggle, and readable field hints.
+- Build with the existing CMake + MSVC Release flow, run the tool tests, and launch the rebuilt executable before finishing.

@@ -1,0 +1,7 @@
+**/build/
+File Unpacker/third-party/
+.vs/
+*.user
+*.pth
+Thumbs.db
+Desktop.ini
